@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Microsoft Learn module achievements of Artemijs Samardanovs.">
+  <title>Certificates | Artemijs Samardanovs</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html"><span class="logo-mark">AS</span>Artemijs Samardanovs</a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="skills.html">Skills &amp; Projects</a></li>
+          <li><a href="certificates.html" aria-current="page">Certificates</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-intro wrap">
+      <h1>Certificates</h1>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <h2>Microsoft Learn achievements</h2>
+        <div class="gallery" role="group" aria-label="Microsoft Learn certificate slideshow. Use arrow keys when focused to change certificates.">
+          <!-- The selected radio button decides which certificate is shown. -->
+          <input type="radio" name="certificate" id="visualstudio" aria-label="Visual Studio Code" checked>
+          <input type="radio" name="certificate" id="github" aria-label="GitHub">
+          <input type="radio" name="certificate" id="git" aria-label="Git">
+
+          <!-- Visual Studio Code certificate and its previous / next arrows. -->
+          <figure class="slide visualstudio-slide">
+            <a href="images/visualstudiocert.jpg" target="_blank" rel="noopener" title="Open full-size certificate in a new tab">
+              <img src="images/visualstudiocert.jpg" width="1429" height="536" alt="Microsoft Learn: Get started with web development using Visual Studio Code, assessment passed on 30 October 2026">
+            </a>
+            <label class="arrow previous" for="git" title="Previous: Git">&#10094;</label>
+            <label class="arrow next" for="github" title="Next: GitHub">&#10095;</label>
+          </figure>
+
+          <!-- GitHub certificate and its previous / next arrows. -->
+          <figure class="slide github-slide">
+            <a href="images/githubcert.jpg" target="_blank" rel="noopener" title="Open full-size certificate in a new tab">
+              <img src="images/githubcert.jpg" width="1432" height="535" alt="Microsoft Learn: Introduction to GitHub, assessment passed on 30 October 2026">
+            </a>
+            <label class="arrow previous" for="visualstudio" title="Previous: Visual Studio Code">&#10094;</label>
+            <label class="arrow next" for="git" title="Next: Git">&#10095;</label>
+          </figure>
+
+          <!-- Git certificate and its previous / next arrows. -->
+          <figure class="slide git-slide">
+            <a href="images/gitcert.jpg" target="_blank" rel="noopener" title="Open full-size certificate in a new tab">
+              <img src="images/gitcert.jpg" width="1432" height="539" alt="Microsoft Learn: Introduction to Git, assessment passed on 30 October 2026">
+            </a>
+            <label class="arrow previous" for="github" title="Previous: GitHub">&#10094;</label>
+            <label class="arrow next" for="visualstudio" title="Next: Visual Studio Code">&#10095;</label>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>&copy; 2026 Artemijs Samardanovs</span>
+      <span>IT support &middot; Cyber security &middot; Sweden</span>
+    </div>
+  </footer>
+</body>
+</html>

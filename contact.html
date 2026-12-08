@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact Artemijs Samardanovs - email, phone and a simple message form.">
+  <title>Contact | Artemijs Samardanovs</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html"><span class="logo-mark">AS</span>Artemijs Samardanovs</a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="skills.html">Skills &amp; Projects</a></li>
+          <li><a href="certificates.html">Certificates</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-intro wrap">
+      <h1>Contact</h1>
+    </section>
+
+    <section class="section">
+      <div class="wrap two-col">
+        <div class="card">
+          <h2>Send a message</h2>
+          <p class="note">The form uses built-in HTML validation. When you press send, your own email app opens with the message ready to go.</p>
+          <form action="mailto:artemigo3724@gmail.com" method="post" enctype="text/plain">
+            <label for="name">Your name</label>
+            <input type="text" id="name" name="name" placeholder="Jane Smith" required maxlength="80">
+
+            <label for="email">Your email</label>
+            <input type="email" id="email" name="email" placeholder="jane@example.com" required>
+
+            <label for="topic">Topic</label>
+            <select id="topic" name="topic" required>
+              <option value="">Choose a topic</option>
+              <option>Job opportunity</option>
+              <option>Technical project</option>
+              <option>Other</option>
+            </select>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Write your message here..." required maxlength="1000"></textarea>
+
+            <button type="submit" class="button">Send message</button>
+          </form>
+        </div>
+
+        <div class="card">
+          <h2>Direct contact</h2>
+          <ul class="info-list">
+            <li><strong>Email:</strong> <a href="mailto:artemigo3724@gmail.com">artemigo3724@gmail.com</a></li>
+            <li><strong>Phone:</strong> <a href="tel:+46723732739">+46 72 373 2739</a></li>
+            <li><strong>Location:</strong> Bor&aring;s, Sweden</li>
+            <li><strong>Work style:</strong> on-site, hybrid or remote, including night shifts</li>
+          </ul>
+          <p>
+            <span class="tag">IT support</span>
+            <span class="tag">Cyber security</span>
+            <span class="tag">Cloud technology</span>
+          </p>
+
+          <h2>Frequently asked questions</h2>
+          <details>
+            <summary>What am I studying?</summary>
+            <p>Business Information Technology, Cyber Security, at Laurea University of Applied Sciences. Currently in the second semester, working with Azure and Docker.</p>
+          </details>
+          <details>
+            <summary>Do you work night shifts?</summary>
+            <p>Yes, I am open to night shifts as well as on-site, hybrid or remote full-time work. My notice period is one month.</p>
+          </details>
+          <details>
+            <summary>Where do I work best?</summary>
+            <p>Anywhere with good tools and a clear process. My background is partner and customer support, incident investigation and technical documentation.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>&copy; 2026 Artemijs Samardanovs</span>
+      <span>IT support &middot; Cyber security &middot; Sweden</span>
+    </div>
+  </footer>
+</body>
+</html>
